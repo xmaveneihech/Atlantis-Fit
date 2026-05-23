@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atlantis Fit — Сила океана в каждом движении</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=Inter:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Основные стили -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ======================== НАВИГАЦИЯ ======================== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__icon">&#9807;</span>
+        <span class="logo__text">ATLANTIS<span class="logo__accent">FIT</span></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#about" class="nav__link">О клубе</a>
+        <a href="#programs" class="nav__link">Направления</a>
+        <a href="#trainers" class="nav__link">Тренеры</a>
+        <a href="#contact" class="nav__link">Контакты</a>
+        <a href="#contact" class="btn btn--gold btn--sm">Записаться</a>
+      </nav>
+
+      <!-- Бургер -->
+      <button class="burger" id="burger" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ======================== HERO ======================== -->
+  <section class="hero" id="hero">
+    <!-- Параллакс-фон -->
+    <div class="hero__bg" id="heroBg">
+      <div class="hero__overlay"></div>
+      <!-- Декоративные волны SVG -->
+      <svg class="hero__wave" viewBox="0 0 1440 320" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path fill="rgba(198,164,63,0.08)" d="M0,160L48,149.3C96,139,192,117,288,128C384,139,480,181,576,186.7C672,192,768,160,864,138.7C960,117,1056,107,1152,117.3C1248,128,1344,160,1392,176L1440,192L1440,320L0,320Z"/>
+      </svg>
+      <svg class="hero__wave hero__wave--2" viewBox="0 0 1440 320" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path fill="rgba(198,164,63,0.05)" d="M0,224L60,213.3C120,203,240,181,360,186.7C480,192,600,224,720,218.7C840,213,960,171,1080,160C1200,149,1320,171,1380,181.3L1440,192L1440,320L0,320Z"/>
+      </svg>
+    </div>
+
+    <!-- Частицы -->
+    <div class="particles" id="particles"></div>
+
+    <div class="container hero__content">
+      <div class="hero__badge fade-up" data-delay="0">Премиальный фитнес-клуб</div>
+      <h1 class="hero__title fade-up" data-delay="100">
+        Сила океана<br /><em>в каждом движении</em>
+      </h1>
+      <p class="hero__sub fade-up" data-delay="200">
+        Премиальный фитнес-клуб с бассейном, spa и авторскими программами.<br />
+        Первая тренировка — в подарок.
+      </p>
+      <div class="hero__actions fade-up" data-delay="300">
+        <a href="#contact" class="btn btn--gold">Записаться бесплатно</a>
+        <a href="#programs" class="btn btn--outline">Наши программы</a>
+      </div>
+      <!-- Декоративная линия -->
+      <div class="hero__line fade-up" data-delay="400"></div>
+    </div>
+
+    <!-- Скролл-индикатор -->
+    <div class="scroll-hint">
+      <span></span>
+      <p>Прокрутите вниз</p>
+    </div>
+  </section>
+
+  <!-- ======================== ПРЕИМУЩЕСТВА ======================== -->
+  <section class="advantages" id="about">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="section-label">Почему мы</span>
+        <h2 class="section-title">Стандарт, которому <em>нет равных</em></h2>
+      </div>
+
+      <div class="advantages__grid">
+
+        <div class="card fade-up" data-delay="0">
+          <div class="card__icon">
+            <i class="fas fa-dumbbell"></i>
+          </div>
+          <h3 class="card__title">Топовое оборудование</h3>
+          <p class="card__text">Technogym, Hammer Strength и Life Fitness — оборудование, которое используют чемпионы мирового уровня.</p>
+        </div>
+
+        <div class="card fade-up" data-delay="100">
+          <div class="card__icon">
+            <i class="fas fa-medal"></i>
+          </div>
+          <h3 class="card__title">Тренеры чемпионы</h3>
+          <p class="card__text">Мастера спорта с опытом от 10 лет. Каждый тренер — практикующий спортсмен и сертифицированный специалист.</p>
+        </div>
+
+        <div class="card fade-up" data-delay="200">
+          <div class="card__icon">
+            <i class="fas fa-clock"></i>
+          </div>
+          <h3 class="card__title">24 / 7</h3>
+          <p class="card__text">Клуб открыт круглосуточно. Тренируйтесь в любое удобное время без ограничений и очередей.</p>
+        </div>
+
+        <div class="card fade-up" data-delay="300">
+          <div class="card__icon">
+            <i class="fas fa-heart-pulse"></i>
+          </div>
+          <h3 class="card__title">Индивидуальный подход</h3>
+          <p class="card__text">Персональные программы питания, восстановления и тренировок. Ваш результат — наш приоритет.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== НАПРАВЛЕНИЯ ======================== -->
+  <section class="programs" id="programs">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="section-label">Направления</span>
+        <h2 class="section-title">Найдите <em>своё</em></h2>
+      </div>
+
+      <div class="programs__grid">
+
+        <div class="prog-card fade-up" data-delay="0">
+          <div class="prog-card__num">01</div>
+          <div class="prog-card__icon"><i class="fas fa-fire-flame-curved"></i></div>
+          <h3 class="prog-card__title">Силовой тренинг</h3>
+          <p class="prog-card__text">Набор массы, увеличение силы и формирование атлетического тела под руководством мастеров своего дела.</p>
+          <div class="prog-card__tags">
+            <span>Сила</span><span>Масса</span><span>Рельеф</span>
+          </div>
+        </div>
+
+        <div class="prog-card fade-up" data-delay="100">
+          <div class="prog-card__num">02</div>
+          <div class="prog-card__icon"><i class="fas fa-bolt"></i></div>
+          <h3 class="prog-card__title">Функциональный тренинг</h3>
+          <p class="prog-card__text">CrossFit, HIIT, TRX — взрывная выносливость и функциональная сила в высокоинтенсивном формате.</p>
+          <div class="prog-card__tags">
+            <span>CrossFit</span><span>HIIT</span><span>TRX</span>
+          </div>
+        </div>
+
+        <div class="prog-card fade-up" data-delay="200">
+          <div class="prog-card__num">03</div>
+          <div class="prog-card__icon"><i class="fas fa-spa"></i></div>
+          <h3 class="prog-card__title">Йога и стретчинг</h3>
+          <p class="prog-card__text">Гибкость, восстановление и работа с дыханием. Баланс тела и разума в премиальном пространстве.</p>
+          <div class="prog-card__tags">
+            <span>Йога</span><span>Стретчинг</span><span>Дыхание</span>
+          </div>
+        </div>
+
+        <div class="prog-card fade-up" data-delay="300">
+          <div class="prog-card__num">04</div>
+          <div class="prog-card__icon"><i class="fas fa-fist-raised"></i></div>
+          <h3 class="prog-card__title">Бокс и единоборства</h3>
+          <p class="prog-card__text">Техника, реакция, кардио и психологическая устойчивость. Тренируйтесь как профессионал.</p>
+          <div class="prog-card__tags">
+            <span>Бокс</span><span>Реакция</span><span>Кардио</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="programs__action fade-up">
+        <a href="#schedule" class="btn btn--outline-gold">Смотреть полное расписание</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== ТРЕНЕРЫ ======================== -->
+  <section class="trainers" id="trainers">
+    <!-- Декоративный фон секции -->
+    <div class="trainers__bg"></div>
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="section-label">Команда</span>
+        <h2 class="section-title">Тренеры, которым <em>доверяют</em></h2>
+      </div>
+
+      <div class="trainers__grid">
+
+        <div class="trainer-card fade-up" data-delay="0">
+          <div class="trainer-card__photo">
+            <div class="trainer-card__avatar">
+              <i class="fas fa-user-tie"></i>
+            </div>
+            <div class="trainer-card__overlay">
+              <a href="#contact" class="btn btn--outline-sm">Записаться на тренировку</a>
+            </div>
+          </div>
+          <div class="trainer-card__info">
+            <h3 class="trainer-card__name">Александр Волков</h3>
+            <p class="trainer-card__spec">Силовой тренинг</p>
+            <div class="trainer-card__meta">
+              <span><i class="fas fa-star"></i> Мастер спорта</span>
+              <span><i class="fas fa-calendar-check"></i> 12 лет опыта</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="trainer-card fade-up" data-delay="150">
+          <div class="trainer-card__photo">
+            <div class="trainer-card__avatar">
+              <i class="fas fa-user-tie"></i>
+            </div>
+            <div class="trainer-card__overlay">
+              <a href="#contact" class="btn btn--outline-sm">Записаться на тренировку</a>
+            </div>
+          </div>
+          <div class="trainer-card__info">
+            <h3 class="trainer-card__name">Екатерина Морозова</h3>
+            <p class="trainer-card__spec">Функционал и йога</p>
+            <div class="trainer-card__meta">
+              <span><i class="fas fa-star"></i> Сертифицированный тренер</span>
+              <span><i class="fas fa-calendar-check"></i> 8 лет опыта</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="trainer-card fade-up" data-delay="300">
+          <div class="trainer-card__photo">
+            <div class="trainer-card__avatar">
+              <i class="fas fa-user-tie"></i>
+            </div>
+            <div class="trainer-card__overlay">
+              <a href="#contact" class="btn btn--outline-sm">Записаться на тренировку</a>
+            </div>
+          </div>
+          <div class="trainer-card__info">
+            <h3 class="trainer-card__name">Дмитрий Океанов</h3>
+            <p class="trainer-card__spec">Бокс и единоборства</p>
+            <div class="trainer-card__meta">
+              <span><i class="fas fa-star"></i> МСМК</span>
+              <span><i class="fas fa-calendar-check"></i> 15 лет опыта</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== РАСПИСАНИЕ ======================== -->
+  <section class="schedule" id="schedule">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="section-label">Расписание</span>
+        <h2 class="section-title">Каждый день — <em>новый старт</em></h2>
+      </div>
+
+      <div class="schedule__wrap fade-up">
+        <div class="schedule__table-wrap">
+          <table class="schedule__table">
+            <thead>
+              <tr>
+                <th class="schedule__time-col">Время</th>
+                <th data-day="1">ПН</th>
+                <th data-day="2">ВТ</th>
+                <th data-day="3">СР</th>
+                <th data-day="4">ЧТ</th>
+                <th data-day="5">ПТ</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="schedule__time">08:00</td>
+                <td><span class="tag tag--strength">Силовой</span></td>
+                <td><span class="tag tag--yoga">Йога</span></td>
+                <td><span class="tag tag--strength">Силовой</span></td>
+                <td><span class="tag tag--func">Функционал</span></td>
+                <td><span class="tag tag--strength">Силовой</span></td>
+              </tr>
+              <tr>
+                <td class="schedule__time">12:00</td>
+                <td><span class="tag tag--func">Функционал</span></td>
+                <td><span class="tag tag--box">Бокс</span></td>
+                <td><span class="tag tag--yoga">Йога</span></td>
+                <td><span class="tag tag--strength">Силовой</span></td>
+                <td><span class="tag tag--yoga">Йога</span></td>
+              </tr>
+              <tr>
+                <td class="schedule__time">19:00</td>
+                <td><span class="tag tag--box">Бокс</span></td>
+                <td><span class="tag tag--strength">Силовой</span></td>
+                <td><span class="tag tag--func">Функционал</span></td>
+                <td><span class="tag tag--box">Бокс</span></td>
+                <td><span class="tag tag--func">Функционал</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Легенда -->
+        <div class="schedule__legend">
+          <div class="legend-item"><span class="tag tag--strength">Силовой</span></div>
+          <div class="legend-item"><span class="tag tag--func">Функционал</span></div>
+          <div class="legend-item"><span class="tag tag--yoga">Йога</span></div>
+          <div class="legend-item"><span class="tag tag--box">Бокс</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== ФОРМА + КАРТА ======================== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-head fade-up">
+        <span class="section-label">Запись</span>
+        <h2 class="section-title">Начните <em>сегодня</em></h2>
+      </div>
+
+      <div class="contact__grid">
+
+        <!-- Форма -->
+        <div class="contact__form-wrap fade-up" data-delay="0">
+          <div class="contact__form-inner">
+            <h3 class="contact__form-title">Первая тренировка <span>бесплатно</span></h3>
+            <p class="contact__form-sub">Оставьте заявку — менеджер свяжется в течение 15 минут.</p>
+
+            <div class="form-group">
+              <label class="form-label">Ваше имя</label>
+              <input type="text" class="form-input" placeholder="Александр" />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Телефон</label>
+              <input type="tel" class="form-input" placeholder="+7 (___) ___-__-__" />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Выберите тренера</label>
+              <div class="select-wrap">
+                <select class="form-select">
+                  <option value="">— Любой тренер —</option>
+                  <option>Александр Волков (Силовой тренинг)</option>
+                  <option>Екатерина Морозова (Функционал и йога)</option>
+                  <option>Дмитрий Океанов (Бокс и единоборства)</option>
+                </select>
+                <i class="fas fa-chevron-down select-arrow"></i>
+              </div>
+            </div>
+
+            <button class="btn btn--gold btn--full" id="submitBtn">
+              Записаться на бесплатную тренировку
+            </button>
+
+            <p class="form-privacy">Оставляя заявку, вы соглашаетесь с
+              <a href="#">политикой конфиденциальности</a></p>
+          </div>
+        </div>
+
+        <!-- Карта-плейсхолдер -->
+        <div class="contact__map fade-up" data-delay="150">
+          <div class="map__placeholder">
+            <div class="map__grid"></div>
+            <div class="map__pin">
+              <div class="map__pin-dot"><i class="fas fa-location-dot"></i></div>
+              <div class="map__pin-label">
+                <strong>ATLANTIS FIT</strong>
+                <span>г. Москва, ул. Атлантическая, 15</span>
+              </div>
+            </div>
+            <!-- Декоративные дороги SVG -->
+            <svg class="map__roads" viewBox="0 0 400 350" xmlns="http://www.w3.org/2000/svg">
+              <line x1="0" y1="100" x2="400" y2="100" stroke="rgba(255,255,255,0.06)" stroke-width="12"/>
+              <line x1="0" y1="220" x2="400" y2="220" stroke="rgba(255,255,255,0.04)" stroke-width="8"/>
+              <line x1="130" y1="0" x2="130" y2="350" stroke="rgba(255,255,255,0.05)" stroke-width="10"/>
+              <line x1="280" y1="0" x2="280" y2="350" stroke="rgba(255,255,255,0.04)" stroke-width="7"/>
+              <rect x="80" y="120" width="90" height="60" rx="4" fill="rgba(255,255,255,0.03)"/>
+              <rect x="200" y="120" width="110" height="70" rx="4" fill="rgba(255,255,255,0.03)"/>
+              <rect x="80" y="50" width="70" height="40" rx="4" fill="rgba(255,255,255,0.03)"/>
+              <rect x="300" y="50" width="70" height="50" rx="4" fill="rgba(255,255,255,0.03)"/>
+            </svg>
+          </div>
+
+          <div class="contact__info">
+            <div class="contact__info-item">
+              <i class="fas fa-location-dot"></i>
+              <span>г. Москва, ул. Атлантическая, 15</span>
+            </div>
+            <div class="contact__info-item">
+              <i class="fas fa-phone"></i>
+              <span>+7 (999) 123-45-67</span>
+            </div>
+            <div class="contact__info-item">
+              <i class="fas fa-clock"></i>
+              <span>Открыто 24 / 7</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+
+      <div class="footer__left">
+        <a href="#" class="logo logo--sm">
+          <span class="logo__icon">&#9807;</span>
+          <span class="logo__text">ATLANTIS<span class="logo__accent">FIT</span></span>
+        </a>
+        <p class="footer__tagline">Сила океана в каждом движении</p>
+        <p class="footer__copy">© 2026 Atlantis Fit. Все права защищены.</p>
+      </div>
+
+      <div class="footer__center">
+        <nav class="footer__nav">
+          <a href="#about">О клубе</a>
+          <a href="#programs">Направления</a>
+          <a href="#trainers">Тренеры</a>
+          <a href="#schedule">Расписание</a>
+          <a href="#contact">Контакты</a>
+        </nav>
+      </div>
+
+      <div class="footer__right">
+        <div class="footer__contacts">
+          <a href="tel:+79991234567" class="footer__phone">+7 (999) 123-45-67</a>
+          <a href="mailto:info@atlantisfit.ru" class="footer__email">info@atlantisfit.ru</a>
+        </div>
+        <div class="footer__socials">
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+          <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Декоративная линия футера -->
+    <div class="footer__line"></div>
+  </footer>
+
+  <!-- Успешная отправка (скрытый) -->
+  <div class="toast" id="toast">
+    <i class="fas fa-check-circle"></i>
+    <span>Заявка отправлена! Скоро свяжемся.</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
